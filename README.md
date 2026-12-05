@@ -46,6 +46,3 @@ python rhc_qte_torus_noise.py
 * **DOI: ** (`https://doi.org/10.5281/zenodo.24850493`)
 ```
 
-Zenodo DOI
-
-```
