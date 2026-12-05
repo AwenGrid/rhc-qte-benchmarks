@@ -28,3 +28,24 @@ python rhc_qte_qpop.py
 python rhc_qte_sweep.py
 python rhc_qte_fused_phase.py
 python rhc_qte_torus_noise.py
+
+```
+
+## Summary of Empirical Findings
+
+* **GPU Scaling & Fusion:** At $1,048,576$ nodes (`100` iterations, `float32`), CUDA execution achieved `28.2x` speedup on an RTX 4070 (`393.669 ms` vs. `11,100.753 ms` on CPU) and `23.3x` on an RTX 2080 SUPER (`476.908 ms`). With `@torch.jit.script` fusion, `10,000,000` nodes ran `100` iterations in `2,475.62 ms` (`0.40 B node-steps/s`) on the RTX 4070.
+* **1D Ring Coupling:** Adding periodic neighbor coupling raised adjacent-node cosine alignment from `+0.00006` ($\lambda = 0.00$) to `+0.99357` ($\lambda = 0.50$).
+* **$S_4$ QPOP Symmetry:** Averaging over all 24 $S_4$ index permutations reduced sector asymmetry from `6.2226e-03` to `2.9802e-08` (`float32` rounding floor); applying $S_4$ averaging inside the loop collapsed states onto the $(1,1,1,1)$ diagonal attractor ($\text{FoldCoh} \approx 0.70711$, $O_{\text{dim}} \approx 10.4093$).
+* **Phase Sweep ($\theta_{\text{fold}} \times \eta$):** At $\eta = 1.00$, all tested fold angles converged smoothly to $O_{\text{dim}} \approx 7.500$ and $\text{FoldCoh} \approx 2/3$ (`0.6667`), while lowering $\eta$ increased $\text{FoldCoh}$ monotonically (reaching `0.83841` at $137.5^\circ$, $\eta = 0.90$) with no sharp jump at $\eta = 0.96$.
+* **2D Torus & Noise Tolerance:** A central impulse on a $1024 \times 1024$ torus (`150` steps, $\lambda = 0.40$) relaxed toward uniform alignment (`+1.00000`, peak deviation `1.2929` $\to$ `0.0039`). Under per-step Gaussian noise ($\lambda = 0.50$, `100` steps), neighbor alignment stayed above `0.99` through $\sigma = 0.02$ (`+0.99187`), above `0.95` at $\sigma = 0.10$ (`+0.95076`), and dropped to `+0.23046` at $\sigma = 0.50$.
+
+## Attribution & Links
+
+* **Author / Researcher:** Erydir Ceisiwr — ORCID: `0009-0004-4577-5253`
+* **Organization:** Awen Grid (`github.com/AwenGrid`)
+
+```
+
+Zenodo DOI
+
+```
