@@ -43,7 +43,7 @@ python rhc_qte_torus_noise.py
 
 * **Author / Researcher:** Erydir Ceisiwr — ORCID: `0009-0004-4577-5253`
 * **Organization:** Awen Grid (`github.com/AwenGrid`)
-
+* **DOI: ** (`https://doi.org/10.5281/zenodo.24850493`)
 ```
 
 Zenodo DOI
