@@ -16,8 +16,8 @@ Empirical CPU (NumPy), PyTorch CUDA, and standalone NVRTC CUDA C++ benchmark and
 | **Paper II** | *Topological Skyrmion Condensates and Non-Equilibrium Steady-State Invariants in Quaternionic Lattices: Derrick Saturation, Grid Invariance, and the Fluctuation-Dissipation Origin of the Lion Constant* | [10.5281/zenodo.24865929](https://doi.org/10.5281/zenodo.24865929) |
 | **Paper III** | *Three-Dimensional Quaternionic Hopfion Crystals, Dedekind Dimensional Unzipping, and 16.78-Million-Node Steady-State Invariants on $T^3 \times S^3$* | [10.5281/zenodo.24866210](https://doi.org/10.5281/zenodo.24866210) |
 | **Paper IV** | *The 3D Topological Phase Engine: Asymmetric Momentum Transfer, Dynamic Mass-Impedance Throttling, and Real-Time MCR-HDCU Control of Quaternionic Hopfions on $T^3 \times S^3$* | [10.5281/zenodo.24897598](https://doi.org/10.5281/zenodo.24897598) |
-| **Paper V** | *The 3D Silicon Digital Collider: Counter-Rotating Hopfion Voidance, Longitudinal Stress-Energy Focusing, and Dual-GPU $S^3 \times S^7$ Associative Rift Dynamics* | *(Preprint / Forthcoming)* |
-https://doi.org/10.5281/zenodo.24907956
+| **Paper V** | *The 3D Silicon Digital Collider: Counter-Rotating Hopfion Voidance, Longitudinal Stress-Energy Focusing, and Dual-GPU $S^3 \times S^7$ Associative Rift Dynamics* | [10.5281/zenodo.24907956](https://doi.org/10.5281/zenodo.24907956) |
+
 > **Scope Statement:** This repository is a deterministic numerical benchmark, GPU solver, and falsifiability verification suite. Software cannot act on physical matter or generate physical propulsion; all runs verify the exact discrete hypercomplex geometry, topological conservation laws, and control dynamics of the RHC/QTE framework.
 
 ---
