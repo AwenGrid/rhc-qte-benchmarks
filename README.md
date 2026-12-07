@@ -17,7 +17,7 @@ Empirical CPU (NumPy), PyTorch CUDA, and standalone bare-metal NVRTC CUDA C++ be
 | **Paper III** | *Three-Dimensional Quaternionic Hopfion Crystals, Dedekind Dimensional Unzipping, and 16.78-Million-Node Steady-State Invariants on $T^3 \times S^3$* | [10.5281/zenodo.24866210](https://doi.org/10.5281/zenodo.24866210) |
 | **Paper IV** | *The 3D Topological Phase Engine: Asymmetric Momentum Transfer, Dynamic Mass-Impedance Throttling, and Real-Time MCR-HDCU Control of Quaternionic Hopfions on $T^3 \times S^3$* | [10.5281/zenodo.24897598](https://doi.org/10.5281/zenodo.24897598) |
 | **Paper V** | *The 3D Silicon Digital Collider: Counter-Rotating Hopfion Voidance, Longitudinal Stress-Energy Focusing, and Dual-GPU $S^3 \times S^7$ Associative Rift Dynamics* | [10.5281/zenodo.24907956](https://doi.org/10.5281/zenodo.24907956) |
-| **Paper VI** | *The Billion-Node Topological Continuum: Dual-GPU $T^3 \times S^3$ Domain Sharding, `snorm16` Rolling-Slab Streaming to $1024^3$ ($4{,}096$ Hopfions), and 3D Relativistic Acoustic-Impedance Wave Scattering* | `[PAPER_VI_DOI]` |
+| **Paper VI** | *The Billion-Node Topological Continuum: Dual-GPU $T^3 \times S^3$ Domain Sharding, `snorm16` Rolling-Slab Streaming to $1024^3$ ($4{,}096$ Hopfions), and 3D Relativistic Acoustic-Impedance Wave Scattering* | [10.5281/zenodo.24915253](https://doi.org/10.5281/zenodo.24915253) |
 
 > **Scope Statement:** This repository is a deterministic numerical benchmark, GPU solver, and falsifiability verification suite. Software cannot act on physical matter or generate physical propulsion; all runs verify the exact discrete hypercomplex geometry, topological conservation laws, and control dynamics of the RHC/QTE framework.
 
@@ -111,6 +111,6 @@ python generate_paper6_figures.py                 # Render Paper VI 300-DPI Figu
 
 * **Author / Researcher:** Erydir Ceisiwr — ORCID: [0009-0004-4577-5253](https://orcid.org/0009-0004-4577-5253)
 * **Organization:** Awen Grid ([github.com/AwenGrid](https://github.com/AwenGrid) · [Academia.edu](https://independentresearcher.academia.edu/ErydirCeisiwr))
-* **Zenodo DOIs:** [Paper I](https://doi.org/10.5281/zenodo.24850493) · [Paper II](https://doi.org/10.5281/zenodo.24865929) · [Paper III](https://doi.org/10.5281/zenodo.24866210) · [Paper IV](https://doi.org/10.5281/zenodo.24897598) · [Paper V](https://doi.org/10.5281/zenodo.24907956) · `[Paper VI DOI]`
+* **Zenodo DOIs:** [Paper I](https://doi.org/10.5281/zenodo.24850493) · [Paper II](https://doi.org/10.5281/zenodo.24865929) · [Paper III](https://doi.org/10.5281/zenodo.24866210) · [Paper IV](https://doi.org/10.5281/zenodo.24897598) · [Paper V](https://doi.org/10.5281/zenodo.24907956) · [Paper VI](https://doi.org/10.5281/zenodo.24915253)
 ````
 
