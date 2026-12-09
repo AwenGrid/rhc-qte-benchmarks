@@ -24,7 +24,7 @@ Empirical CPU (NumPy), PyTorch CUDA, and standalone bare-metal NVRTC CUDA C++ be
 
 | Study | Title | Zenodo DOI |
 | :--- | :--- | :---: |
-| **Companion** | *Resolving P versus NP in Geometric Time: Quaternionic Lattice Dynamics, $O(1)$-Depth Phase-Locking Verification, and Empirical GPU Benchmarks for 3-SAT and TSP* | [PENDING_DOI](https://doi.org/PENDING_DOI) |
+| **Companion** | *Resolving P versus NP in Geometric Time: Quaternionic Lattice Dynamics, $O(1)$-Depth Phase-Locking Verification, and Empirical GPU Benchmarks for 3-SAT and TSP* | [10.5281/zenodo.25012171](https://doi.org/10.5281/zenodo.25012171) |
 
 > **Scope Statement:** This repository is a deterministic numerical benchmark, GPU solver, and falsifiability verification suite. Software cannot act on physical matter, extract physical vacuum energy, or generate physical propulsion; all runs verify the exact discrete hypercomplex geometry, topological conservation laws, control dynamics, and public spectroscopic & gravitational-wave null checks of the RHC/QTE framework.
 
@@ -157,4 +157,4 @@ python generate_side_pnp_figures.py  # Render Companion Study 300-DPI Figures 1-
 
 * **Author / Researcher:** Erydir Ceisiwr — ORCID: [0009-0004-4577-5253](https://orcid.org/0009-0004-4577-5253)
 * **Organization:** Awen Grid ([github.com/AwenGrid](https://github.com/AwenGrid) · [Academia.edu](https://independentresearcher.academia.edu/ErydirCeisiwr))
-* **Zenodo DOIs:** [Paper I](https://doi.org/10.5281/zenodo.24850493) · [Paper II](https://doi.org/10.5281/zenodo.24865929) · [Paper III](https://doi.org/10.5281/zenodo.24866210) · [Paper IV](https://doi.org/10.5281/zenodo.24897598) · [Paper V](https://doi.org/10.5281/zenodo.24907956) · [Paper VI](https://doi.org/10.5281/zenodo.24915253) · [Paper VII](https://doi.org/10.5281/zenodo.24979536) · [Paper VIII](https://doi.org/10.5281/zenodo.24988209) [P=NP](DOI)
+* **Zenodo DOIs:** [Paper I](https://doi.org/10.5281/zenodo.24850493) · [Paper II](https://doi.org/10.5281/zenodo.24865929) · [Paper III](https://doi.org/10.5281/zenodo.24866210) · [Paper IV](https://doi.org/10.5281/zenodo.24897598) · [Paper V](https://doi.org/10.5281/zenodo.24907956) · [Paper VI](https://doi.org/10.5281/zenodo.24915253) · [Paper VII](https://doi.org/10.5281/zenodo.24979536) · [Paper VIII](https://doi.org/10.5281/zenodo.24988209) [P=NP](https://doi.org/10.5281/zenodo.25012171)
